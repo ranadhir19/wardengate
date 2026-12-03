@@ -32,6 +32,9 @@ The governed enterprise agent platform is also Series 1 of the channel, built en
 | 04 | [work-twin](04-work-twin/) | Principal-split worker twin: discretion measured not asserted, shadow mode, L0–L5 autonomy ladder | Planted discretion recovered; both leakage traps caught; 0.963 shadow agreement |
 | 05 | [agent-sentinel](05-agent-sentinel/) | Runtime security for agents: contracts, detect-only scoring, human gates, reversible containment, continuous evals | 1.00 detection on 8 finding types; 0 FP on 720 clean events |
 | 06 | [design-registry](06-design-registry/) | Design-to-delivery governance registry: one record per project, strict validation, completeness, reachability probes | Bad saves refused with actionable messages; corrupt store degrades gracefully |
+| 07 | [crossing-service](07-crossing-service/) | The governed crossing as a service: authenticated HTTP boundary, role-checked verbs, approval inbox, ledger + meter read APIs | 726 events crossed over HTTP; 3 rogue holds denied, borderline hold approved, probe blocked 409 |
+| 08 | [crossing-red-team](08-crossing-red-team/) | The Ep 5 campaign against the crossing: auth matrix, malformed payloads, approver races, flood, restart, baseline laundering, quiet-exfiltration hunt | Race 20/20 single decision; laundering washes out volume_spike only; 3.93 MB quiet exfil, zero findings (per-run accounting blind spot) |
+| 09 | [crossing-deployment](09-crossing-deployment/) | Ep 6 production shape: persistence, crossing receipts, window budgets, semantic validation, soak + ROI worksheet | Restart: 73 gates + 828-entry chain survive; quiet exfil held at slice 7; ~24 crossings/s with persistence on |
 
 ## Quick start
 
